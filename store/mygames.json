@@ -106,6 +106,21 @@
       "version": "02.10",
       "description": "Region: EUR\nVersion: 02.10\nMin FW: 1.00\nSize: 700.00 MB",
       "downloadSource": "https://datanodes.to/ewx6d7mxema2/Donkey_Kong_Bananza_Switch_2_NSP_DLC.rar"
+    },
+    {
+      "titleId": "PPSA38500",
+      "title": "Grand Theft Auto VI GTA 6",
+      "downloadLinks": [
+        {
+          "name": "EUR Game (v01.00) - Direct",
+          "url": "https://vikingfile.com/d/3He7HxFmzY/GTA_VI_Ultimate_PPSA38500_01.002.001_FW4.XX_ALL_DLCs_ALL_Fixes%20%5BPSPKG.com%5D.pkg"
+        }
+      ],
+      "category": "game",
+      "posterUrl": "https://jpcdn.it/img/r/180/224/788c4a0be0c7323e94c3e6e54f012376.webp",
+      "version": "01.00",
+      "description": "Region: EUR\nVersion: 01.00\nMin FW: 4.00\nSize: 207.01 GB",
+      "downloadSource": "https://vikingfile.com/d/3He7HxFmzY/GTA_VI_Ultimate_PPSA38500_01.002.001_FW4.XX_ALL_DLCs_ALL_Fixes%20%5BPSPKG.com%5D.pkg"
     }
   ]
 }
